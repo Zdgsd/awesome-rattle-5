@@ -357,6 +357,7 @@ Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtur
 - [chigwell/cookiecutter-rattlex-package](https://github.com/chigwell/cookiecutter-rattlex-package) - Cookiecutter template generating Rattlex libraries with contracts, tests, and `rpack` dependencies.
 - [chigwell/rattlex-python](https://github.com/chigwell/rattlex-python) - Build tool for native CPython extensions from Rattlex with generated bindings and typed wheels.
 - [claim-checker](https://github.com/teamsylas-local/claim-checker) - Claim checker for Oracle code written in Rattle that reports settled, refused, or malformed claims.
+- [contract-mutate-rt](https://github.com/Zdgsd/contract-mutate-rt) - Mutation testing for Rattle contracts: plants 288 mutants into rattle-json's verified functions and reports which ones the contracts catch and which slip through.
 - [ij-rattle](https://github.com/jonnyzzz/ij-rattle) - Unofficial Rattle and AnTT plugin for IntelliJ-based IDEs and source of Ratchet IDE.
 - [maraca](https://github.com/apenugon/maraca) - Package manager, native build driver, and proof auditor for Rattle and AnTT with a verified example crate.
 - [port-to-rattle-anything](https://github.com/NicolasBecasAzagra/port-to-rattle-anything) - Unofficial agent skill for porting programs to Rattle, comparing behavior, and proving contracts.
